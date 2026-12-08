@@ -1,0 +1,292 @@
+{
+  "id": "atendimento-reitoria",
+  "version": 1,
+  "title": "Como correu o seu atendimento?",
+  "intro": "Leva menos de 1 minuto. As respostas são anónimas e ajudam-nos a melhorar.",
+  "thanks": "Obrigado. A sua opinião faz mesmo diferença.",
+  "questions": [
+    {
+      "id": "servico",
+      "type": "single",
+      "title": "Que serviço procurou hoje?",
+      "required": true,
+      "options": [
+        {
+          "value": "academicos",
+          "label": "Serviços Académicos"
+        },
+        {
+          "value": "tesouraria",
+          "label": "Tesouraria / Propinas"
+        },
+        {
+          "value": "bolsas",
+          "label": "Bolsas e Ação Social"
+        },
+        {
+          "value": "internacional",
+          "label": "Relações Internacionais"
+        },
+        {
+          "value": "rh",
+          "label": "Recursos Humanos"
+        },
+        {
+          "value": "outro",
+          "label": "Outro"
+        }
+      ]
+    },
+    {
+      "id": "perfil",
+      "type": "single",
+      "title": "Qual é a sua ligação à universidade?",
+      "required": false,
+      "options": [
+        {
+          "value": "estudante",
+          "label": "Estudante"
+        },
+        {
+          "value": "docente",
+          "label": "Docente / Investigador"
+        },
+        {
+          "value": "funcionario",
+          "label": "Funcionário"
+        },
+        {
+          "value": "externo",
+          "label": "Externo / Candidato"
+        }
+      ]
+    },
+    {
+      "id": "satisfacao",
+      "type": "faces",
+      "title": "No geral, como se sentiu com o atendimento?",
+      "required": true,
+      "options": [
+        {
+          "value": 1,
+          "label": "Muito mal"
+        },
+        {
+          "value": 2,
+          "label": "Mal"
+        },
+        {
+          "value": 3,
+          "label": "Assim-assim"
+        },
+        {
+          "value": 4,
+          "label": "Bem"
+        },
+        {
+          "value": 5,
+          "label": "Muito bem"
+        }
+      ]
+    },
+    {
+      "id": "espera",
+      "type": "single",
+      "title": "Quanto tempo esperou até ser atendido(a)?",
+      "required": true,
+      "options": [
+        {
+          "value": "0-5",
+          "label": "Menos de 5 min",
+          "meter": 1
+        },
+        {
+          "value": "5-15",
+          "label": "5 a 15 min",
+          "meter": 2
+        },
+        {
+          "value": "15-30",
+          "label": "15 a 30 min",
+          "meter": 3
+        },
+        {
+          "value": "30+",
+          "label": "Mais de 30 min",
+          "meter": 4
+        }
+      ],
+      "meterMax": 4
+    },
+    {
+      "id": "resolvido",
+      "type": "yesno",
+      "title": "O seu assunto ficou resolvido?",
+      "required": true,
+      "options": [
+        {
+          "value": "sim",
+          "label": "Sim",
+          "icon": "check"
+        },
+        {
+          "value": "parcial",
+          "label": "Em parte",
+          "icon": "half"
+        },
+        {
+          "value": "nao",
+          "label": "Não",
+          "icon": "cross"
+        }
+      ]
+    },
+    {
+      "id": "motivo_nao_resolvido",
+      "type": "multi",
+      "title": "O que impediu que ficasse resolvido?",
+      "subtitle": "Pode escolher várias.",
+      "required": false,
+      "showIf": {
+        "question": "resolvido",
+        "in": [
+          "nao",
+          "parcial"
+        ]
+      },
+      "options": [
+        {
+          "value": "documentos",
+          "label": "Faltavam documentos"
+        },
+        {
+          "value": "outro_servico",
+          "label": "Fui reencaminhado(a) para outro serviço"
+        },
+        {
+          "value": "info_confusa",
+          "label": "A informação foi pouco clara"
+        },
+        {
+          "value": "sistema",
+          "label": "Problema informático / sistema em baixo"
+        },
+        {
+          "value": "prazo",
+          "label": "Tenho de aguardar uma resposta"
+        },
+        {
+          "value": "outro",
+          "label": "Outro motivo"
+        }
+      ]
+    },
+    {
+      "id": "aspetos",
+      "type": "stars",
+      "title": "Avalie cada aspeto",
+      "subtitle": "Toque nas estrelas. Pode deixar em branco o que não se aplica.",
+      "required": false,
+      "max": 5,
+      "items": [
+        {
+          "value": "simpatia",
+          "label": "Simpatia"
+        },
+        {
+          "value": "clareza",
+          "label": "Clareza da informação"
+        },
+        {
+          "value": "rapidez",
+          "label": "Rapidez"
+        },
+        {
+          "value": "espaco",
+          "label": "Conforto do espaço"
+        }
+      ]
+    },
+    {
+      "id": "destaques",
+      "type": "multi",
+      "title": "O que correu melhor?",
+      "subtitle": "Escolha até 3.",
+      "required": false,
+      "maxSelect": 3,
+      "options": [
+        {
+          "value": "simpatia",
+          "label": "Simpatia"
+        },
+        {
+          "value": "competencia",
+          "label": "Competência"
+        },
+        {
+          "value": "rapidez",
+          "label": "Rapidez"
+        },
+        {
+          "value": "paciencia",
+          "label": "Paciência"
+        },
+        {
+          "value": "explicacao",
+          "label": "Explicação clara"
+        },
+        {
+          "value": "nada",
+          "label": "Nada em especial"
+        }
+      ]
+    },
+    {
+      "id": "canal_preferido",
+      "type": "single",
+      "title": "Da próxima vez, como preferia tratar deste assunto?",
+      "required": false,
+      "options": [
+        {
+          "value": "presencial",
+          "label": "Presencialmente",
+          "icon": "building"
+        },
+        {
+          "value": "online",
+          "label": "Online (portal)",
+          "icon": "laptop"
+        },
+        {
+          "value": "email",
+          "label": "Por email",
+          "icon": "mail"
+        },
+        {
+          "value": "telefone",
+          "label": "Por telefone",
+          "icon": "phone"
+        }
+      ]
+    },
+    {
+      "id": "recomendaria",
+      "type": "scale",
+      "title": "Recomendaria este serviço a um colega?",
+      "required": false,
+      "min": 0,
+      "max": 10,
+      "minLabel": "De todo",
+      "maxLabel": "Sem dúvida"
+    },
+    {
+      "id": "comentario",
+      "type": "text",
+      "title": "Quer deixar alguma sugestão?",
+      "subtitle": "Por favor não inclua dados pessoais.",
+      "required": false,
+      "maxLength": 1000,
+      "placeholder": "Ex.: seria útil poder marcar atendimento online…"
+    }
+  ]
+}

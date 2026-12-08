@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Avaliação do atendimento</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner" id="topbar">
+      <div class="brand">
+        <!-- Logótipo oficial: pedir o SVG aos STIC / Comunicação e guardar como frontend/logo.svg -->
+        <img class="brand__logo" src="logo.svg" alt="" onerror="this.remove()" />
+        <span class="brand__name">universidade<br />de aveiro</span>
+      </div>
+      <span class="topbar__title">Avaliação do atendimento</span>
+    </div>
+    <div class="progress" aria-hidden="true"><div class="progress__bar" id="progress"></div></div>
+  </header>
+
+  <main class="shell">
+    <section id="screen" class="screen" aria-live="polite">
+      <p class="loading">A carregar…</p>
+    </section>
+  </main>
+
+  <footer class="nav" id="nav" hidden>
+    <button type="button" class="btn btn--ghost" id="back" aria-label="Pergunta anterior">← Voltar</button>
+    <button type="button" class="btn btn--primary" id="next">Continuar</button>
+  </footer>
+
+  <!-- honeypot anti-bot: escondido para humanos -->
+  <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true" />
+
+  <script src="app.js"></script>
+</body>
+</html>
